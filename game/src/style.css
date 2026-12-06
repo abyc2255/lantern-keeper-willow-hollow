@@ -1,0 +1,43 @@
+/* The Lantern Keeper of Willow Hollow — page shell.
+   The canvas fills the window; the game draws everything itself. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b0e1a;
+  overflow: hidden;
+  font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(120% 100% at 50% 0%, #141a33 0%, #0b0e1a 70%);
+}
+
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  outline: none;
+  cursor: default;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
+
+#hint {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  color: #8d94b8;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
